@@ -79,8 +79,13 @@ I'm studying Computer Engineering and a Master's in Artificial Intelligence at U
 
 ## <img src="./pixel/title-hello.png" alt="say hello" width="246">
 
-AAlways down to chat about tech, random ideas, or just to say hi. Drop me an [email](mailto:izzisalgado@gmail.com) or connect with me on [LinkedIn](https://www.linkedin.com/in/isidora-salgado/).
+Always down to chat about tech, random ideas, or just to say hi. Drop me an [email](mailto:izzisalgado@gmail.com) or connect with me on [LinkedIn](https://www.linkedin.com/in/isidora-salgado/).
 
-<p align="center">⋆ <i>"You won't. It's a leap of faith. That's all it is."</i> ⋆<br><sub>Spider-Man: Into the Spider-Verse</sub></p>
+<br>
+
+<p align="center">
+  <img src="./pixel/quote.png" alt="&quot;You won't. It's a leap of faith. That's all it is.&quot;" width="452"><br><br>
+  <img src="./pixel/quote-credit.png" alt="Spider-Man: Into the Spider-Verse" width="396">
+</p>
 
 <p align="center">(っ◔◡◔)っ ♥ thanks for visiting! ♥</p>
